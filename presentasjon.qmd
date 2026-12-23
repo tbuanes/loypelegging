@@ -1,0 +1,34 @@
+---
+title: "Løypelegging"
+lang: nb
+format:
+  revealjs:
+    theme: simple
+    width: 1600
+    height: 900
+    embed-resources: true
+---
+
+## {background-image="bilder/skog.jpg" background-size="cover"}
+
+## Tre bilder ved siden av hverandre
+
+::: {layout-ncol=3}
+![Start](bilder/a.jpg)
+
+![Post 5](bilder/b.jpg)
+
+![Mål](bilder/c.jpg)
+:::
+
+## Bilde og tekst
+
+:::: {.columns}
+::: {.column width="65%"}
+![](bilder/kart.png)
+:::
+::: {.column width="35%"}
+- Første poeng
+- Andre poeng
+:::
+::::
